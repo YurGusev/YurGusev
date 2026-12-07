@@ -1,7 +1,7 @@
 <!-- GitHub profile README for YurGusev -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1E3A8A,50:0EA5E9,100:22D3EE&amp;height=180&amp;section=header&amp;text=Юрий%20Гусев&amp;fontSize=44&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=40&amp;desc=Backend%20%2F%20Platform%20Engineer&amp;descAlignY=62&amp;descSize=18" alt="Юрий Гусев — Backend / Platform Engineer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1E3A8A,50:0EA5E9,100:22D3EE&amp;height=180&amp;section=header&amp;text=Юрий%20Гусев&amp;fontSize=44&amp;fontColor=ffffff&amp;animation=none&amp;fontAlignY=40&amp;desc=Backend%20%2F%20Platform%20Engineer&amp;descAlignY=62&amp;descSize=18" alt="Юрий Гусев — Backend / Platform Engineer" />
 </p>
 
 <p align="center">
@@ -63,7 +63,7 @@
 ## GitHub
 
 <p align="center">
-  <img height="160" src="https://github-stats-extended.vercel.app/api?username=YurGusev&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true&amp;locale=ru&amp;hide=stars,contribs&amp;rank_icon=github" alt="Статистика GitHub: коммиты, pull requests, issues" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YurGusev&amp;theme=tokyonight" alt="Публичная активность на GitHub" />
 </p>
 
 <p align="center">
