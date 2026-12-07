@@ -14,7 +14,7 @@
 
 > I design backend systems where business rules, data, and external services converge into a verifiable process.
 
-I work on problems where implementing an endpoint is not enough: you need to define ownership boundaries, lock down contracts, withstand duplicate delivery, and prove the result with checks.
+I work on problems where implementing an endpoint is not enough: you need to define ownership boundaries, lock down contracts, handle duplicate delivery, and prove the result with checks.
 
 - **.NET / C#** — enterprise ECM solutions and integrations: Directum RX, ASP.NET Core, EF Core, Blazor, MS SQL Server, and PostgreSQL.
 - **TypeScript / Node.js** — service platforms: Fastify, PostgreSQL, Kafka, HTTP and event contracts, Outbox/Inbox, OpenTelemetry, React.
@@ -46,8 +46,8 @@ I work on problems where implementing an endpoint is not enough: you need to def
 ## Engineering Principles
 
 - **Contract before implementation.** Define boundaries, data owners, and interaction schema first; then write code that respects them.
-- **Duplicate delivery is a normal mode.** Idempotent operations, Outbox/Inbox, leases, and fencing instead of "let's retry".
-- **Unknown outcome is an outcome.** An unconfirmed external operation is not blindly retried: read the latest state first, then decide.
+- **Duplicate delivery is a normal case.** Idempotent operations, Outbox/Inbox, leases, and fencing instead of "let's retry".
+- **An unknown outcome is still an outcome.** An unconfirmed external operation is not blindly retried: read the latest state first, then decide.
 - **Verification is part of delivery.** Unit/integration/e2e, architecture tests, live runs against PostgreSQL and Kafka, negative scenarios, backup/restore, and release gates.
 - **Documentation is part of the code.** ADRs, schemas, runbooks, and acceptance criteria change in the same PR as the behavior.
 - **Secure by default.** mTLS inside the perimeter, least-privilege roles, secrets outside the repository, no writes to external systems from the UI or agents.
@@ -67,7 +67,7 @@ I use agents as a tool with limited permissions and mandatory verification:
 </p>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=YurGusev&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8&amp;locale=en" alt="Top languages in public repositories" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=YurGusev&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=6&amp;locale=en" alt="Top languages in public repositories" />
 </p>
 
 <p align="center">
