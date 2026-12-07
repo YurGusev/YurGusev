@@ -66,6 +66,8 @@
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YurGusev&amp;theme=tokyonight" alt="Публичная активность на GitHub" />
 </p>
 
+<p align="center"><sub>Публичная статистика. Основная работа — в приватных репозиториях.</sub></p>
+
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1E3A8A,50:0EA5E9,100:22D3EE&amp;height=120&amp;section=footer" alt="" />
 </p>
